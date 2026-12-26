@@ -1,87 +1,76 @@
-# Lil Slam2 — Slime Studios
+# Lil Slam2 for MOD
 
-> **MOD Dwarf, Duo and Duo X:** this fork adds a port to MOD devices, by HLG Audio Labs, in [`mod-devices/`](mod-devices/README.md). Everything else is Slime Studios' original.
+Slime Studios' [Lil Slam2](https://github.com/SlimeStudiosOfficial/SlimeStudios) high-gain amp, with its cabinet and its animated face, as an LV2 plugin for MOD Dwarf, Duo and Duo X. Ported by HLG Audio Labs. For the Windows and macOS plugin, go to the original project.
 
-**Free, open-source high-gain guitar distortion and cabinet simulation.**
+![Lil Slam2](bundle/lil-slam2.lv2/modgui/screenshot-lil-slam2.png)
 
-https://github.com/user-attachments/assets/05f192f1-a424-4f84-9d38-157a9225310a
+**Status:** version 1.0.1 was tried on a MOD Dwarf. Everything since then (cabinet IRs, presets, LITE) passes the automated tests, on the Dwarf and Duo builds under emulation.
 
-[Download the original full-quality MP4](docs/lil-slam2-showcase.mp4)
+## Install
 
-Created by **Slime Studios** for heavy guitar tones, with a reactive amplifier interface and the Studio Master audio engine.
+Connect the unit by USB, open [builder.mod.audio](https://builder.mod.audio/buildroot) and upload [`lil-slam2.mk`](recipes/lil-slam2.mk), or [`lil-slam2-lite.mk`](recipes/lil-slam2-lite.mk) for the lighter LITE version. Keep the file name. When the build is done, click Install, then reload the MOD web page and search for "Lil Slam2".
 
-## Downloads
+`lil-slam2.mk` holds the whole port. The builder downloads DPF and Slime Studios' original artwork from their public repositories, at fixed commits.
 
-v3.7.6 is a visual-only update that removes ghost lettering from the preset display. The original [v3.7.5 release and downloads](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/tag/v3.7.5) remain available.
+Without the builder, make the file for your device with `tools/build_device.sh` (see below) and send it from a terminal:
 
-**[Download Lil Slam2 v3.7.6](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/tag/v3.7.6)**
+    base64 < lil-slam2-dwarf.tgz | tr -d '\n' | curl -F 'package=@-;filename=lil-slam2.tgz' http://192.168.51.1/sdk/install
 
-| Platform | Format | Download |
-|---|---|---|
-| Windows 10/11 x64 | VST3 installer | [Windows installer (.exe)](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/download/v3.7.6/Lil_Slam2_3.7.6_Windows_x64_VST3_Setup.exe) |
-| macOS 11+ (Intel & Apple Silicon) | Universal VST3 installer | [Mac VST3 (.pkg)](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/download/v3.7.6/Lil_Slam2_3.7.6_macOS_Universal_VST3.pkg) |
-| macOS 11+ (Intel & Apple Silicon) | Universal standalone app | [Standalone ZIP](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/download/v3.7.6/Lil_Slam2_3.7.6_macOS_Universal_Standalone.zip) |
-| Windows 10/11 x64 | Manual VST3 bundle | [Manual ZIP](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/download/v3.7.6/Lil_Slam2_3.7.6_Windows_x64_VST3_Manual.zip) |
-| Developers | Current complete source | [Source ZIP](https://github.com/SlimeStudiosOfficial/SlimeStudios/archive/refs/heads/main.zip) |
-| Developers | v3.7.6 release snapshot | [Tagged source ZIP](https://github.com/SlimeStudiosOfficial/SlimeStudios/archive/refs/tags/v3.7.6.zip) |
+## Controls
 
-Use the installers for the simplest setup. Rescan VST3 plug-ins in your DAW afterward. The macOS standalone application runs without a DAW; extract it and move it to Applications.
+| On the face | What it does |
+| --- | --- |
+| Input Level | Level into the amp. Double-click turns the studio compressor on or off; the knob lights green when it is on. |
+| Gain, Scream | Distortion, and the tight overdrive in front of it |
+| Threshold | Noise gate threshold |
+| Bass, Mid, Treble, Presence | Tone |
+| Volume, Output Level | Power amp level, and the final level |
+| Boost, Bite, Gate | Switches |
+| Logo | Click to bypass |
+| Preset, Save, Delete | MOD's own presets for this plugin, stored on the device. Click Delete twice to delete. |
+| Cabinet | The original cabinet, an impulse response (IR) file, or no cabinet |
 
-### Download verification
+Double-click any other knob to reset it. Boost Gain, Depth, Contour and Studio Comp are in the plugin's settings panel.
 
-The release includes SHA-256 checksums for the downloads. The Windows installer is not Authenticode-signed; the macOS packages are not Developer ID-signed or notarized (Mac binaries have ad-hoc signatures). Operating-system warnings are therefore possible. Check your download against the published checksum and verify its provenance before opening. Matching checksums do not certify that software is safe.
+### Cabinet
 
-- [Release checksums](https://github.com/SlimeStudiosOfficial/SlimeStudios/releases/tag/v3.7.6)
-- [Public build and validation history](https://github.com/SlimeStudiosOfficial/SlimeStudios/actions)
-- [Installation, source builds and testing](docs/BUILDING.md)
+The amp starts with the original's own cabinet. To use an IR, put WAV files in "Speaker Cabinets IRs" with MOD's file manager, then click the Cabinet display and pick one. Any sample rate works, in 16, 24 or 32 bits or floating point. The first channel is used, up to 85 ms at 48 kHz. The level is matched to the original cabinet, and IR Level in the same list trims it. An IR adds no delay. "No cabinet" is for a separate cab plugin or a real power amp and speaker.
 
-## Features
+### Presets
 
-- High-gain distortion, cabinet simulation, EQ, presence, Scream, Boost, Bite and Gate.
-- Built-in cabinet simulation tuned for heavy guitar tones. No external IR files required; custom IR loading is not supported.
-- Input/output signal meters, guitar tuner and preset management.
-- Reactive purple tube lighting, green slime and velvet textures.
-- Three-second Slime Studios startup animation.
+"Studio Master Reference" is the original's preset. Tight Chug, Scooped Slam, Doom Wall, Singing Lead, Classic Crunch and Edge of Breakup are new, matched to it in loudness, and leave your cabinet choice alone. Presets that version 1.0 saved in your browser still show at the end of the list; select one and click Save to keep it on the device.
 
-## Source code and ports
+### LITE
 
-The complete C++ source, JUCE integration, graphics, presets, tests and packaging scripts are here. The [release tag](https://github.com/SlimeStudiosOfficial/SlimeStudios/tree/v3.7.6) identifies the source used for v3.7.6.
+Lil Slam2 LITE is a separate plugin with the same controls, presets and cabinet choices, for about half the processor load. It has no tuner, and only the knobs, switches, meters and the light of the valves move on its face. The sound stays within 0.2 dB of the full version (`tests/compare_lite.py` measures it), with slightly more aliasing on very high notes at high gain. Its delay is 48 samples (1 ms). Upload `lil-slam2-lite.mk` to install it. Pedalboards don't switch from one version to the other by themselves.
 
-| Path | Purpose |
-|---|---|
-| [Source/Engine.h](Source/Engine.h) | Audio DSP engine (portable C++17) |
-| [Source/Plugin.cpp](Source/Plugin.cpp) | JUCE processor, parameters and host integration |
-| [Source/ChugEditor.h](Source/ChugEditor.h), [Assets/](Assets/) | User interface and artwork |
-| [CMakeLists.txt](CMakeLists.txt), [Packaging/](Packaging/) | Build and packaging |
-| [Tests/](Tests/), [Presets/](Presets/) | Regression tests and factory reference preset |
+### Good to know
 
-**MOD Dwarf / LV2:** Ports are welcome. Start with the C++ engine in `Source/Engine.h` and implement the target platform's LV2 wrapper and controls. MOD Dwarf is not an officially tested or supported platform yet. See the [developer notes](docs/BUILDING.md#mod-dwarf-and-linux-ports).
+The full version is mono, with 96 samples of delay (2 ms at 48 kHz) plus the tone filters.
 
-## License
+The slime splashes when the input or the amp is close to clipping. The animation runs in your browser, so it uses none of the device's audio processing.
 
-Copyright © 2026 Slime Studios. Licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only). Third-party components retain their own licenses; see [NOTICE](NOTICE). Contributions and ports are welcome under the license. Please preserve copyright notices and credit Slime Studios.
+## Build and test
 
-## Official and Unofficial Releases
+    git submodule update --init --recursive
+    make                                 # for this computer
+    make test                            # null test against the original engine
+    tools/build_device.sh dwarf          # or duo, duox
+    tools/check.sh                       # audio tests, also on the ARM builds under qemu
+    python3 tools/make_recipe.py         # dist/lil-slam2.mk for the online builder
+    python3 tests/test_face.py <mod-ui>  # the face, with mod-ui's own control code
+    python3 tests/test_face_device.py <mod-ui>   # its presets and cabinet picker
+    tools/make_presets.py                # writes the factory presets
 
-Forks, modifications and community contributions are welcome. Modified releases should be clearly identified as unofficial and must not imply endorsement by Slime Studios. Please retain the original project credits and applicable license notices.
+LITE is built from the same sources, with `SLAM_LITE` defined:
 
-*Lil Slam2 was developed with AI assistance.*
+    python3 tools/make_lite.py                   # its bundle, after a change to the full one's
+    make NAME=lil-slam2-lite
+    tools/build_device.sh dwarf lil-slam2-lite
+    NAME=lil-slam2-lite tools/check.sh           # NAME works for the face tests too
+    python3 tests/compare_lite.py                # its sound against the full version's
+    python3 tools/make_recipe.py lil-slam2-lite
 
-## ⚠️ WARNING: LIL’ SLAM ⚠️
+## Credits and license
 
-**Please read before chugging.**
-
-Side effects may include:
-
-- Involuntary stank face
-- Sudden onset of neck thickness
-- Forgetting every note above the lowest string
-- Neighbors learning what a breakdown is against their will
-- Spontaneous two-stepping in the kitchen
-- Pig-squealing during work meetings
-
-Do not use Lil’ Slam if you are allergic to fun.
-
-If your chug lasts longer than four hours, congratulations.
-
-*This warning is 100% fake. No doctors were consulted. Well, one was, but he started moshing.*
+Ported by HLG Audio Labs. Original plugin, sound, artwork and animation: Copyright (C) 2026 Slime Studios. AGPL-3.0-only; see `LICENSE` and `NOTICE` for what this port changed. Built with [DPF](https://github.com/DISTRHO/DPF) and the [MOD plugin playbook](https://github.com/Kiwooky/MOD-plugin-playbook).

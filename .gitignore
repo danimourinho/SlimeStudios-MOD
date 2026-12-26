@@ -1,10 +1,6 @@
-build*/
+bin/
+build/
 dist/
-nuget/
-Packaging/dependencies/
-JUCE/
-.DS_Store
+*.o
+*.d
 __pycache__/
-*.user
-*.pdb
-PORTABLE-TEST-RESULTS.txt
