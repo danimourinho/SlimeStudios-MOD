@@ -1,5 +1,7 @@
 # Lil Slam2 — Slime Studios
 
+> **MOD Dwarf, Duo and Duo X:** this fork adds a port to MOD devices, by HLG Audio Labs, in [`mod-devices/`](mod-devices/README.md). Everything else is Slime Studios' original.
+
 **Free, open-source high-gain guitar distortion and cabinet simulation.**
 
 https://github.com/user-attachments/assets/05f192f1-a424-4f84-9d38-157a9225310a

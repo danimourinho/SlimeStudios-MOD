@@ -1,0 +1,52 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://github.com/danimourinho/lil-slam2-lite>
+    a lv2:Plugin , lv2:SimulatorPlugin ;
+    lv2:binary <lil-slam2-lite_dsp.so> ;
+    rdfs:seeAlso <lil-slam2-lite.ttl> , <modgui.ttl> .
+
+# Factory presets, written by tools/make_presets.py
+
+<https://github.com/danimourinho/lil-slam2-lite#studio-master-reference>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Studio Master Reference" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/danimourinho/lil-slam2-lite#tight-chug>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Tight Chug" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/danimourinho/lil-slam2-lite#scooped-slam>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Scooped Slam" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/danimourinho/lil-slam2-lite#doom-wall>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Doom Wall" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/danimourinho/lil-slam2-lite#singing-lead>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Singing Lead" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/danimourinho/lil-slam2-lite#classic-crunch>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Classic Crunch" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<https://github.com/danimourinho/lil-slam2-lite#edge-of-breakup>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Edge of Breakup" ;
+    rdfs:seeAlso <presets.ttl> .

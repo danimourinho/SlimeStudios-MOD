@@ -1,0 +1,159 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://github.com/danimourinho/lil-slam2-lite#studio-master-reference>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Studio Master Reference" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.9 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.6 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -60.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 4.0 ] ,
+             [ lv2:symbol "mid" ; pset:value -4.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 5.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.8 ] ,
+             [ lv2:symbol "volume" ; pset:value 0.85 ] ,
+             [ lv2:symbol "output" ; pset:value -18.0 ] ,
+             [ lv2:symbol "boost" ; pset:value 1.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 1.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.65 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.45 ] ,
+             [ lv2:symbol "contour" ; pset:value 0.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 0.0 ] ,
+             [ lv2:symbol "cab" ; pset:value 0.0 ] ,
+             [ lv2:symbol "ir_level" ; pset:value 0.0 ] .
+
+<https://github.com/danimourinho/lil-slam2-lite#tight-chug>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Tight Chug" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.75 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.75 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -52.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 2.0 ] ,
+             [ lv2:symbol "mid" ; pset:value -2.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 5.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.75 ] ,
+             [ lv2:symbol "volume" ; pset:value 0.85 ] ,
+             [ lv2:symbol "output" ; pset:value -14.9 ] ,
+             [ lv2:symbol "boost" ; pset:value 1.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 1.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.55 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.35 ] ,
+             [ lv2:symbol "contour" ; pset:value 0.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 0.0 ] .
+
+<https://github.com/danimourinho/lil-slam2-lite#scooped-slam>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Scooped Slam" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.95 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.7 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -54.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 7.0 ] ,
+             [ lv2:symbol "mid" ; pset:value -9.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 6.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.8 ] ,
+             [ lv2:symbol "volume" ; pset:value 0.85 ] ,
+             [ lv2:symbol "output" ; pset:value -18.4 ] ,
+             [ lv2:symbol "boost" ; pset:value 1.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 1.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.65 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.65 ] ,
+             [ lv2:symbol "contour" ; pset:value 0.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 0.0 ] .
+
+<https://github.com/danimourinho/lil-slam2-lite#doom-wall>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Doom Wall" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.8 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.2 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -65.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 7.0 ] ,
+             [ lv2:symbol "mid" ; pset:value 3.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 2.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.45 ] ,
+             [ lv2:symbol "volume" ; pset:value 0.85 ] ,
+             [ lv2:symbol "output" ; pset:value -22.5 ] ,
+             [ lv2:symbol "boost" ; pset:value 0.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 1.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.65 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.8 ] ,
+             [ lv2:symbol "contour" ; pset:value 1.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 0.0 ] .
+
+<https://github.com/danimourinho/lil-slam2-lite#singing-lead>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Singing Lead" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.9 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.45 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -66.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 2.0 ] ,
+             [ lv2:symbol "mid" ; pset:value 5.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 2.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.6 ] ,
+             [ lv2:symbol "volume" ; pset:value 0.85 ] ,
+             [ lv2:symbol "output" ; pset:value -15.5 ] ,
+             [ lv2:symbol "boost" ; pset:value 1.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.65 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.45 ] ,
+             [ lv2:symbol "contour" ; pset:value 0.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 1.0 ] .
+
+<https://github.com/danimourinho/lil-slam2-lite#classic-crunch>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Classic Crunch" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.35 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.15 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -66.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 2.0 ] ,
+             [ lv2:symbol "mid" ; pset:value 3.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 4.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.6 ] ,
+             [ lv2:symbol "volume" ; pset:value 0.85 ] ,
+             [ lv2:symbol "output" ; pset:value -7.1 ] ,
+             [ lv2:symbol "boost" ; pset:value 0.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 1.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.65 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.45 ] ,
+             [ lv2:symbol "contour" ; pset:value 0.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 0.0 ] .
+
+<https://github.com/danimourinho/lil-slam2-lite#edge-of-breakup>
+    a pset:Preset ;
+    lv2:appliesTo <https://github.com/danimourinho/lil-slam2-lite> ;
+    rdfs:label "Edge of Breakup" ;
+    lv2:port [ lv2:symbol "input" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gain" ; pset:value 0.05 ] ,
+             [ lv2:symbol "scream" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gate_threshold" ; pset:value -70.0 ] ,
+             [ lv2:symbol "bass" ; pset:value 2.0 ] ,
+             [ lv2:symbol "mid" ; pset:value 1.0 ] ,
+             [ lv2:symbol "treble" ; pset:value 4.0 ] ,
+             [ lv2:symbol "presence" ; pset:value 0.6 ] ,
+             [ lv2:symbol "volume" ; pset:value 1.0 ] ,
+             [ lv2:symbol "output" ; pset:value 5.9 ] ,
+             [ lv2:symbol "boost" ; pset:value 0.0 ] ,
+             [ lv2:symbol "bite" ; pset:value 0.0 ] ,
+             [ lv2:symbol "gate" ; pset:value 1.0 ] ,
+             [ lv2:symbol "boost_gain" ; pset:value 0.65 ] ,
+             [ lv2:symbol "depth" ; pset:value 0.45 ] ,
+             [ lv2:symbol "contour" ; pset:value 0.0 ] ,
+             [ lv2:symbol "comp" ; pset:value 0.0 ] .
