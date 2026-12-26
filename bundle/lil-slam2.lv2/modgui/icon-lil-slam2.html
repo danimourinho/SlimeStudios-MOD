@@ -1,0 +1,45 @@
+<div class="mod-pedal lil-slam2-face lil-slam2{{{cns}}}" data-ns="{{{ns}}}">
+    <canvas class="ls-canvas"></canvas>
+    <div mod-role="drag-handle" class="mod-drag-handle"></div>
+
+    <div class="ls-logo" title="Bypass" mod-role="bypass"></div>
+
+    <div class="ls-knob ls-large ls-input" title="Input Level. Double-click: Studio Compressor on/off" mod-role="input-control-port" mod-port-symbol="input"></div>
+    <div class="ls-knob ls-medium ls-gain" title="Gain" mod-role="input-control-port" mod-port-symbol="gain"></div>
+    <div class="ls-knob ls-scream" title="Scream" mod-role="input-control-port" mod-port-symbol="scream"></div>
+    <div class="ls-knob ls-threshold" title="Gate Threshold" mod-role="input-control-port" mod-port-symbol="gate_threshold"></div>
+    <div class="ls-knob ls-bass" title="Bass" mod-role="input-control-port" mod-port-symbol="bass"></div>
+    <div class="ls-knob ls-mid" title="Mid" mod-role="input-control-port" mod-port-symbol="mid"></div>
+    <div class="ls-knob ls-treble" title="Treble" mod-role="input-control-port" mod-port-symbol="treble"></div>
+    <div class="ls-knob ls-presence" title="Presence" mod-role="input-control-port" mod-port-symbol="presence"></div>
+    <div class="ls-knob ls-volume" title="Volume" mod-role="input-control-port" mod-port-symbol="volume"></div>
+    <div class="ls-knob ls-large ls-output" title="Output Level" mod-role="input-control-port" mod-port-symbol="output"></div>
+
+    <div class="ls-switch ls-boost" title="Boost" mod-widget="switch" mod-role="input-control-port" mod-port-symbol="boost"></div>
+    <div class="ls-switch ls-bite" title="Bite" mod-widget="switch" mod-role="input-control-port" mod-port-symbol="bite"></div>
+    <div class="ls-switch ls-gate" title="Gate" mod-widget="switch" mod-role="input-control-port" mod-port-symbol="gate"></div>
+
+    <div class="ls-button ls-preset" title="Presets"></div>
+    <div class="ls-button ls-save" title="Save preset"></div>
+    <div class="ls-button ls-delete" title="Delete preset"></div>
+    <div class="ls-list ls-preset-list"></div>
+    <form class="ls-preset-name"><input type="text" maxlength="40" placeholder="Preset name" autocomplete="off"><button type="submit">SAVE</button></form>
+    <div class="ls-button ls-cab" title="Cabinet: original, IR file or none"></div>
+    <div class="ls-list ls-cab-list"></div>
+    <div class="ls-toast"></div>
+
+    <div class="mod-pedal-input">
+        {{#effect.ports.audio.input}}
+        <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-input-image"></div>
+        </div>
+        {{/effect.ports.audio.input}}
+    </div>
+    <div class="mod-pedal-output">
+        {{#effect.ports.audio.output}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.audio.output}}
+    </div>
+</div>
